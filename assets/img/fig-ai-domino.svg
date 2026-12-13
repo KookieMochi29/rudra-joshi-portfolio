@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="AI Domino 3-Layer Systemic Exposure Network">
+  <rect width="600" height="420" fill="#fafbfc"/>
+  <rect x="16" y="16" width="568" height="388" fill="#ffffff" stroke="#e5e8ec" stroke-width="1.5"/>
+  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" fill="#019ebd" letter-spacing="1.2">AI DOMINO // 3-LAYER COMPUTE DEPENDENCY &amp; VaR ENGINE</text>
+  <line x1="36" y1="62" x2="564" y2="62" stroke="#eeeeee" stroke-width="1.5"/>
+
+  <!-- Root node -->
+  <rect x="36" y="156" width="134" height="76" rx="4" fill="#333333"/>
+  <text x="103" y="188" text-anchor="middle" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#ffffff">OpenAI Compute</text>
+  <text x="103" y="208" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#9bdce9">Shock Origin Node</text>
+
+  <!-- Edges to 3 tiers -->
+  <path d="M170 176 C205 176, 200 112, 232 112" fill="none" stroke="#019ebd" stroke-width="2"/>
+  <path d="M170 194 L232 194" fill="none" stroke="#019ebd" stroke-width="2"/>
+  <path d="M170 212 C205 212, 200 276, 232 276" fill="none" stroke="#019ebd" stroke-width="2"/>
+
+  <!-- 3 Tiers -->
+  <rect x="232" y="84" width="166" height="56" rx="3" fill="#f0fafc" stroke="#019ebd" stroke-width="1.4"/>
+  <text x="315" y="108" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Layer 1: Direct Contracts</text>
+  <text x="315" y="126" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#555555">Enterprise API &amp; licensing</text>
+
+  <rect x="232" y="166" width="166" height="56" rx="3" fill="#f0fafc" stroke="#019ebd" stroke-width="1.4"/>
+  <text x="315" y="190" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Layer 2: MSFT-Mediated</text>
+  <text x="315" y="208" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#555555">Azure cloud concentration</text>
+
+  <rect x="232" y="248" width="166" height="56" rx="3" fill="#f0fafc" stroke="#019ebd" stroke-width="1.4"/>
+  <text x="315" y="272" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Layer 3: Supply Chain</text>
+  <text x="315" y="290" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#555555">Silicon, power &amp; datacenter</text>
+
+  <!-- Edges to VaR aggregator -->
+  <path d="M398 112 C424 112, 420 176, 444 176" fill="none" stroke="#333333" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <path d="M398 194 L444 194" fill="none" stroke="#333333" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <path d="M398 276 C424 276, 420 212, 444 212" fill="none" stroke="#333333" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+  <!-- VaR Ledger Box -->
+  <rect x="444" y="138" width="120" height="112" rx="4" fill="#fafafa" stroke="#333333" stroke-width="1.8"/>
+  <text x="504" y="164" text-anchor="middle" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#777777">MODELED VaR</text>
+  <text x="504" y="195" text-anchor="middle" font-family="Lato, sans-serif" font-size="25" font-weight="700" fill="#017a92">~$553B</text>
+  <text x="504" y="216" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#333333">SEC Filing</text>
+  <text x="504" y="232" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#333333">Audit Ledger</text>
+
+  <!-- Bottom formula strip -->
+  <rect x="36" y="334" width="528" height="46" rx="3" fill="#f7f7f7" stroke="#e2e2e2"/>
+  <text x="300" y="362" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="12.5" fill="#333333">Aggregate Exposure = Σ (Exposure_i % × TTM_Revenue_i)  [10-K / 10-Q traced]</text>
+</svg>

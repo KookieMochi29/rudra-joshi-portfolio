@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluentify AI / Voca & Early Prototypes — Rudra Joshi</title>
+  <meta name="description" content="Fluentify AI voice-first employability coach and early concept prototypes See Me and IntroKit by Rudra Joshi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- LEFT SIDEBAR (Fukasawa 280px persistent navigation & widgets) -->
+  <aside class="sidebar" aria-label="Site navigation and profile">
+    <div class="sidebar-header">
+      <div class="blog-title">
+        <a href="../index.html">Rudra Joshi</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">
+        <span>Menu</span>
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <p class="blog-tagline">B.Tech CS &amp; AI &middot; Tensor School of CS &amp; AI (S-VYASA), Bengaluru</p>
+
+    <div class="sidebar-desktop-only">
+      <hr class="sidebar-divider">
+
+      <nav aria-label="Primary">
+        <ul class="main-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li class="current-menu-parent">
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li class="current-menu-item"><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      </nav>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget widget_search">
+        <form class="search-form" role="search" aria-label="Search portfolio">
+          <input id="sidebar-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+        </form>
+        <div id="sidebar-search-results" class="search-results" role="region" aria-label="Search results"></div>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget">
+        <h2 class="widget-title">Direct Links</h2>
+        <ul class="widget-list">
+          <li><a href="mailto:rudrajoshi1802@gmail.com">rudrajoshi1802@gmail.com</a></li>
+          <li><a href="https://github.com/KookieMochi29" target="_blank" rel="noopener noreferrer">GitHub (@KookieMochi29) &nearr;</a></li>
+          <li><a href="https://www.linkedin.com/in/rudra-joshi-235196365" target="_blank" rel="noopener noreferrer">LinkedIn Profile &nearr;</a></li>
+          <li><a href="../academic-record.html">ICPC Regionalist &rsquo;26</a></li>
+        </ul>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="credits">
+        <p>&copy; 2026 Rudra Joshi.</p>
+        <p>Bengaluru, India.</p>
+        <p>Evidence labels current as of Dec 2026.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE SLIDE-DOWN DRAWER (<= 1000px, Fukasawa #2d2d2d drawer) -->
+  <div id="mobile-navigation" class="mobile-navigation" aria-label="Mobile navigation">
+    <ul class="mobile-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li class="current-menu-parent">
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li class="current-menu-item"><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    <div class="mobile-search">
+      <form class="search-form" role="search" aria-label="Mobile search">
+        <input id="mobile-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+      </form>
+      <div id="mobile-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- MAIN WRAPPER & WHITE CONTENT SHEET -->
+  <div class="wrapper">
+    <main id="main-content" class="content thin">
+      <article class="post">
+        <div class="post-inner">
+          <header class="post-header">
+            <h1 class="post-title">Fluentify AI / Voca &amp; Early Prototypes</h1>
+            <p class="post-subtitle">Voice-first employability coaching alongside transparently labeled concept prototypes.</p>
+            <div class="post-meta-bar">
+              <span class="tag built">Built</span>
+              <span class="tag concept">Concept</span>
+              <span><strong>Timeline:</strong> Jun&ndash;Nov 2026</span>
+              <span><strong>Live:</strong> <a href="https://fluentify-ai.netlify.app" target="_blank" rel="noopener noreferrer">fluentify-ai.netlify.app &nearr;</a></span>
+            </div>
+          </header>
+
+          <div class="post-content">
+            <h2>Fluentify AI / Voca <span class="tag built">Built</span></h2>
+            <p><em>Fluentify AI</em> (also iterated under <em>Voca</em>) is a voice-first AI coach built for English speaking, structured writing, and job-interview practice. Rather than penalizing regional accents or shared-room background noise, feedback loops focus on clarity, pacing, structure, and actionable employability readiness for underserved learners.</p>
+
+            <figure class="case-figure">
+              <img src="../assets/img/fig-fluentify.svg" alt="Fluentify AI voice coaching pipeline and early concept boundaries for See Me and IntroKit">
+              <figcaption>Figure 1. Built and deployed Fluentify AI coaching flow separated explicitly from early-stage concept prototypes.</figcaption>
+            </figure>
+
+            <div class="btn-row">
+              <a class="btn-block" href="https://fluentify-ai.netlify.app" target="_blank" rel="noopener noreferrer">Open Fluentify AI Live App &nearr;</a>
+            </div>
+
+            <hr class="section-rule">
+
+            <h2 id="early-concepts">Smaller Prototypes &amp; Concepts <span class="tag concept">Concept</span></h2>
+            <p>In keeping with the portfolio&rsquo;s evidence rubric, early explorations are listed for completeness without claiming production deployment or clinical/enterprise validation:</p>
+            <ul>
+              <li><strong>See Me (2026):</strong> A reflective conversational companion built around Socratic questioning and explicit ethical guardrails (refusing clinical diagnosis and escalating distress cues appropriately).</li>
+              <li><strong>IntroKit (2026):</strong> A proctored candidate-screening workflow prototype built during a summer AI camp to explore structured technical assessment flows.</li>
+            </ul>
+
+            <nav class="post-nav" aria-label="Case study navigation">
+              <div><span>Previous Project</span><a href="./cansat.html">&larr; CanSat 2027</a></div>
+              <div style="text-align:right"><span>Research</span><a href="../research/ai-domino.html">AI Domino Risk Terminal &rarr;</a></div>
+            </nav>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <div class="mobile-credits">
+      &copy; 2026 Rudra Joshi &middot; Bengaluru, India &middot; Evidence labels as of Dec 2026
+    </div>
+  </div>
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rudra Joshi — Computation, Systems & Quantitative Modeling</title>
+  <meta name="description" content="Rudra Joshi — B.Tech CS & AI at Tensor School of CS & AI (S-VYASA). Research and engineering in systemic-risk modeling, privacy-aware clinical AI, and space propulsion feasibility.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body data-root="./">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- LEFT SIDEBAR (Fukasawa 280px persistent navigation & widgets) -->
+  <aside class="sidebar" aria-label="Site navigation and profile">
+    <div class="sidebar-header">
+      <div class="blog-title">
+        <a href="./index.html">Rudra Joshi</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">
+        <span>Menu</span>
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <p class="blog-tagline">B.Tech CS &amp; AI &middot; Tensor School of CS &amp; AI (S-VYASA), Bengaluru</p>
+
+    <div class="sidebar-desktop-only">
+      <hr class="sidebar-divider">
+
+      <nav aria-label="Primary">
+        <ul class="main-menu">
+        <li class="current-menu-item"><a href="./index.html">Home</a></li>
+        <li>
+          <a href="./projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="./projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="./projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="./projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="./research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="./research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="./research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="./research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="./research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="./academic-record.html">Academic Record</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      </nav>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget widget_search">
+        <form class="search-form" role="search" aria-label="Search portfolio">
+          <input id="sidebar-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+        </form>
+        <div id="sidebar-search-results" class="search-results" role="region" aria-label="Search results"></div>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget">
+        <h2 class="widget-title">Direct Links</h2>
+        <ul class="widget-list">
+          <li><a href="mailto:rudrajoshi1802@gmail.com">rudrajoshi1802@gmail.com</a></li>
+          <li><a href="https://github.com/KookieMochi29" target="_blank" rel="noopener noreferrer">GitHub (@KookieMochi29) &nearr;</a></li>
+          <li><a href="https://www.linkedin.com/in/rudra-joshi-235196365" target="_blank" rel="noopener noreferrer">LinkedIn Profile &nearr;</a></li>
+          <li><a href="./academic-record.html">ICPC Regionalist &rsquo;26</a></li>
+        </ul>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="credits">
+        <p>&copy; 2026 Rudra Joshi.</p>
+        <p>Bengaluru, India.</p>
+        <p>Evidence labels current as of Dec 2026.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE SLIDE-DOWN DRAWER (<= 1000px, Fukasawa #2d2d2d drawer) -->
+  <div id="mobile-navigation" class="mobile-navigation" aria-label="Mobile navigation">
+    <ul class="mobile-menu">
+        <li class="current-menu-item"><a href="./index.html">Home</a></li>
+        <li>
+          <a href="./projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="./projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="./projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="./projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="./research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="./research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="./research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="./research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="./research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="./academic-record.html">Academic Record</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    <div class="mobile-search">
+      <form class="search-form" role="search" aria-label="Mobile search">
+        <input id="mobile-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+      </form>
+      <div id="mobile-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- MAIN WRAPPER & WHITE CONTENT SHEET -->
+  <div class="wrapper">
+    <main id="main-content" class="content thin">
+      <article class="post">
+        <div class="post-inner">
+          <header class="post-header">
+            <h1 class="post-title">Rudra Joshi</h1>
+            <p class="post-subtitle">First-year B.Tech in Computer Science &amp; AI &middot; Tensor School of CS &amp; AI (S-VYASA), Bengaluru (Class of 2030)</p>
+          </header>
+
+          <div class="post-content">
+            <p>My name is Rudra Joshi. I build systems I can <em>defend</em>, and models I can <em>falsify</em>.</p>
+
+            <!-- Dual 50/50 Photo Columns (mirroring Cameron Wolfe's dual top portrait + action photos) -->
+            <div class="dual-columns">
+              <figure class="visual-plate square-photo">
+                <img src="./assets/img/rudra-portrait.jpg" alt="Portrait of Rudra Joshi">
+                <figcaption>Rudra Joshi &middot; B.Tech CS &amp; AI, Tensor School of CS &amp; AI (S-VYASA), Bengaluru.</figcaption>
+              </figure>
+              <figure class="visual-plate square-photo">
+                <img src="./assets/img/workbench-hero.jpg" alt="Embedded ESP32 sensor breadboard alongside code, mathematical notebook, and calipers on workbench">
+                <figcaption>Quantitative modeling &amp; embedded systems &middot; ACM ICPC Regionalist &rsquo;26.</figcaption>
+              </figure>
+            </div>
+
+            <p>My work sits where mathematics, software engineering, and real-world risk meet: network models of systemic AI exposure, privacy-aware clinical AI, and feasibility studies for space propulsion. I am drawn to problems where a model&rsquo;s usefulness depends on being honest about what it does <em>not</em> know&mdash;a risk number is only as good as the filing it traces to, a clinical note is only safe if uncertainty is flagged for a human, and a propulsion estimate is only meaningful once separated from what flight missions have actually shown.</p>
+
+            <p>That habit runs through everything documented on this site: <strong>auditable data lineage</strong> in finance, <strong>consent and privilege boundaries</strong> in health AI, and <strong>evidence tiers</strong> in aerospace. I qualified for the <strong>ACM ICPC Asia West Amritapuri Regional 2026</strong> (onsite invitation, Jan 1&ndash;2, 2027), and I am seeking a <strong>Summer 2027 undergraduate research placement</strong> where reproducible code and careful quantitative analysis are the point.</p>
+          </div>
+        </div>
+
+        <!-- Centered Showcase Heading + Evidence Legend + Category Filter -->
+        <div class="showcase-header" id="work">
+          <h2>Projects &amp; Research</h2>
+          <p class="evidence-legend">
+            <span>Evidence labels:</span>
+            <span class="tag built">Built</span>
+            <span class="tag calc">Calculated</span>
+            <span class="tag study">Study</span>
+            <span class="tag concept">Concept</span>
+          </p>
+          <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+            <button class="filter-chip active" type="button" data-filter="all">All (7)</button>
+            <button class="filter-chip" type="button" data-filter="research">Research</button>
+            <button class="filter-chip" type="button" data-filter="systems">Systems &amp; AI</button>
+            <button class="filter-chip" type="button" data-filter="hardware">Hardware</button>
+          </div>
+        </div>
+
+        <!-- Signature Fukasawa 973px Wide Alternating 50/50 Media & Text Rows -->
+        <div class="alignwide-container">
+          <div class="showcase-list" id="showcase-list">
+
+            <!-- 1. AI Domino (Media Left) -->
+            <div class="media-text" data-category="research">
+              <div class="media-text__media">
+                <a href="./research/ai-domino.html">
+                  <img src="./assets/img/fig-ai-domino.svg" alt="AI Domino three-layer corporate compute dependency network and $553B VaR audit ledger">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag built">Built</span>
+                  <span>Jun&ndash;Jul 2026 &middot; Research</span>
+                </div>
+                <h3 class="media-text__title"><a href="./research/ai-domino.html">AI Domino &mdash; Institutional Risk Terminal</a></h3>
+                <p class="media-text__summary">Maps public-company revenue dependence on OpenAI compute across direct contracts, Microsoft-mediated exposure, and the supply chain&mdash;aggregating roughly <strong>$553B</strong> of modeled VaR exposure tied directly to an audit ledger of SEC filings.</p>
+                <ul class="stack-inline"><li>Python</li><li>NumPy</li><li>Pandas</li><li>VaR</li><li>SEC Filings</li></ul>
+                <div class="media-text__links">
+                  <a href="./research/ai-domino.html">Read technical study &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. ClinScribe (Media Right) -->
+            <div class="media-text has-media-on-the-right" data-category="systems">
+              <div class="media-text__media">
+                <a href="./projects/clinscribe.html">
+                  <img src="./assets/img/fig-clinscribe.svg" alt="ClinScribe consent-gated clinical voice notes and isolated doctor-patient API architecture">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag built">Built</span>
+                  <span>Oct&ndash;Nov 2026 &middot; Systems &amp; AI</span>
+                </div>
+                <h3 class="media-text__title"><a href="./projects/clinscribe.html">ClinScribe &mdash; Voice-First Clinical Notes</a></h3>
+                <p class="media-text__summary">Converts consented doctor&ndash;patient consultations (including Hindi&ndash;English code-switching) into structured draft notes with isolated doctor/patient APIs, automatic access revocation on reopen, clinician uncertainty flags, and HTTP 401 runbook checks.</p>
+                <ul class="stack-inline"><li>TypeScript</li><li>React</li><li>Zod</li><li>Vitest</li><li>Appwrite</li><li>Deepgram</li><li>Sarvam</li></ul>
+                <div class="media-text__links">
+                  <a href="./projects/clinscribe.html">Read case study &rarr;</a>
+                  <a href="https://clinscribee.appwrite.network" target="_blank" rel="noopener noreferrer">Live app &nearr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. SOLARIS (Media Left) -->
+            <div class="media-text" data-category="research hardware">
+              <div class="media-text__media">
+                <a href="./research/solaris.html">
+                  <img src="./assets/img/solaris-sail.jpg" alt="SOLARIS reflective aluminized thin-film solar sail quadrant tensioned on composite booms on an optical bench">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag calc">Calculated</span>
+                  <span>Nov 2026 &middot; Aerospace Research</span>
+                </div>
+                <h3 class="media-text__title"><a href="./research/solaris.html">SOLARIS &mdash; Solar Sail Feasibility</a></h3>
+                <p class="media-text__summary">Analytical trade study for an illustrative 16&nbsp;m&sup2; sail on a 10&nbsp;kg spacecraft at 1&nbsp;AU (<strong>~145&nbsp;&mu;N</strong> thrust, <strong>14.5&nbsp;&mu;m/s&sup2;</strong> acceleration), pairing a parameter sweep, uncertainty budget, and torsion-balance test concept with a 4-tier flight-heritage rubric.</p>
+                <ul class="stack-inline"><li>Photon Momentum</li><li>Uncertainty Budget</li><li>Mission Trade Study</li></ul>
+                <div class="media-text__links">
+                  <a href="./research/solaris.html">Read feasibility study &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. CanSat 2027 (Media Right) -->
+            <div class="media-text has-media-on-the-right" data-category="hardware">
+              <div class="media-text__media">
+                <a href="./projects/cansat.html">
+                  <img src="./assets/img/cansat-bench.jpg" alt="CanSat 2027 Team Singularity 3D-printed cylindrical container, PocketQube frame, ESP32, Bosch BMP sensor, and XBee radio on workbench">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag built">In Progress</span>
+                  <span>2026&ndash;27 &middot; Flight Hardware</span>
+                </div>
+                <h3 class="media-text__title"><a href="./projects/cansat.html">CanSat 2027 &mdash; Team Singularity</a></h3>
+                <p class="media-text__summary">Leading a four-subsystem build (mechanical, electronics, telemetry, flight software) featuring a 3D-printed CAD container and PocketQube fit-check, ESP32 MCU, Bosch BMP barometric sensor, and XBee radio link under a US$1,000 cap toward PDR readiness.</p>
+                <ul class="stack-inline"><li>CAD</li><li>ESP32</li><li>Bosch BMP</li><li>XBee Telemetry</li></ul>
+                <div class="media-text__links">
+                  <a href="./projects/cansat.html">Read engineering brief &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. UPI and the Digital Economy (Media Left) -->
+            <div class="media-text" data-category="research">
+              <div class="media-text__media">
+                <a href="./research/upi-economy.html">
+                  <img src="./assets/img/fig-upi.svg" alt="UPI ten-year macroeconomic CAGR curve and four-party clearing architecture">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag study">Study</span>
+                  <span>Oct 2026 &middot; Macroeconomics</span>
+                </div>
+                <h3 class="media-text__title"><a href="./research/upi-economy.html">UPI and the Digital Economy</a></h3>
+                <p class="media-text__summary">Ten-year macroeconomic analysis of India&rsquo;s Unified Payments Interface (FY2016&ndash;17 to FY2025&ndash;26), examining transaction volume CAGR, money velocity, institutional clearing rails, merchant-fee restructuring, and cross-border digital public infrastructure.</p>
+                <ul class="stack-inline"><li>CAGR Modeling</li><li>Macroeconomics</li><li>Technical Writing</li></ul>
+                <div class="media-text__links">
+                  <a href="./research/upi-economy.html">Read analysis &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. DNA as a Long-Term Data Medium (Media Right) -->
+            <div class="media-text has-media-on-the-right" data-category="research">
+              <div class="media-text__media">
+                <a href="./research/dna-storage.html">
+                  <img src="./assets/img/fig-dna.svg" alt="DNA data storage binary-to-nucleotide encoding and error correction pipeline">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag study">Study</span>
+                  <span>Nov 2026 &middot; Coding Theory &amp; Bio</span>
+                </div>
+                <h3 class="media-text__title"><a href="./research/dna-storage.html">DNA as a Long-Term Data Medium</a></h3>
+                <p class="media-text__summary">Technical review of molecular archival storage: binary-to-nucleotide mapping, error-correcting codes for synthesis/sequencing errors, oligo index addressing, GC-content and homopolymer constraints, and cost/latency bottlenecks.</p>
+                <ul class="stack-inline"><li>Coding Theory</li><li>Bioinformatics</li><li>Literature Synthesis</li></ul>
+                <div class="media-text__links">
+                  <a href="./research/dna-storage.html">Read technical review &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Fluentify AI & Early Prototypes (Media Left) -->
+            <div class="media-text" data-category="systems">
+              <div class="media-text__media">
+                <a href="./projects/fluentify.html">
+                  <img src="./assets/img/fig-fluentify.svg" alt="Fluentify AI voice-first employability coach and early concept prototypes See Me and IntroKit">
+                </a>
+              </div>
+              <div class="media-text__content">
+                <div class="media-text__meta">
+                  <span class="tag built">Built</span>
+                  <span class="tag concept">Concept</span>
+                  <span>Jun&ndash;Nov 2026</span>
+                </div>
+                <h3 class="media-text__title"><a href="./projects/fluentify.html">Fluentify AI / Voca &amp; Early Prototypes</a></h3>
+                <p class="media-text__summary">Voice-first AI coach for English speaking, writing, and interview readiness designed around accent- and noise-tolerant feedback, alongside transparently labeled early-stage prototypes (<em>See Me</em> and <em>IntroKit</em>).</p>
+                <ul class="stack-inline"><li>Voice AI</li><li>Product Design</li><li>Ethical Guardrails</li></ul>
+                <div class="media-text__links">
+                  <a href="./projects/fluentify.html">Read project notes &rarr;</a>
+                  <a href="https://fluentify-ai.netlify.app" target="_blank" rel="noopener noreferrer">Live app &nearr;</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Bottom CTA inside 620px column -->
+        <div class="post-inner">
+          <hr class="section-rule">
+          <div class="post-content">
+            <h3>Methodology &amp; Academic Record</h3>
+            <p>Every project above separates established facts from calculations and early concepts, keeps numerical lineage inspectable, and designs failure modes before features. For coursework, competition honours, and full contact details, explore the sections below:</p>
+            <div class="btn-row">
+              <a class="btn-block" href="./research.html">Research &amp; Methodology</a>
+              <a class="btn-block outline" href="./academic-record.html">Academic Record</a>
+              <a class="btn-block outline" href="./contact.html">Contact for Summer 2027</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <div class="mobile-credits">
+      &copy; 2026 Rudra Joshi &middot; Bengaluru, India &middot; Evidence labels as of Dec 2026
+    </div>
+  </div>
+
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>

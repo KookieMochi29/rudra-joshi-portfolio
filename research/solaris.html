@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLARIS — Solar Sail Feasibility — Rudra Joshi</title>
+  <meta name="description" content="Photon-momentum solar sail feasibility calculations, uncertainty budget, and flight-heritage rubric by Rudra Joshi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- LEFT SIDEBAR (Fukasawa 280px persistent navigation & widgets) -->
+  <aside class="sidebar" aria-label="Site navigation and profile">
+    <div class="sidebar-header">
+      <div class="blog-title">
+        <a href="../index.html">Rudra Joshi</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">
+        <span>Menu</span>
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <p class="blog-tagline">B.Tech CS &amp; AI &middot; Tensor School of CS &amp; AI (S-VYASA), Bengaluru</p>
+
+    <div class="sidebar-desktop-only">
+      <hr class="sidebar-divider">
+
+      <nav aria-label="Primary">
+        <ul class="main-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li>
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li class="current-menu-parent">
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li class="current-menu-item"><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      </nav>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget widget_search">
+        <form class="search-form" role="search" aria-label="Search portfolio">
+          <input id="sidebar-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+        </form>
+        <div id="sidebar-search-results" class="search-results" role="region" aria-label="Search results"></div>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget">
+        <h2 class="widget-title">Direct Links</h2>
+        <ul class="widget-list">
+          <li><a href="mailto:rudrajoshi1802@gmail.com">rudrajoshi1802@gmail.com</a></li>
+          <li><a href="https://github.com/KookieMochi29" target="_blank" rel="noopener noreferrer">GitHub (@KookieMochi29) &nearr;</a></li>
+          <li><a href="https://www.linkedin.com/in/rudra-joshi-235196365" target="_blank" rel="noopener noreferrer">LinkedIn Profile &nearr;</a></li>
+          <li><a href="../academic-record.html">ICPC Regionalist &rsquo;26</a></li>
+        </ul>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="credits">
+        <p>&copy; 2026 Rudra Joshi.</p>
+        <p>Bengaluru, India.</p>
+        <p>Evidence labels current as of Dec 2026.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE SLIDE-DOWN DRAWER (<= 1000px, Fukasawa #2d2d2d drawer) -->
+  <div id="mobile-navigation" class="mobile-navigation" aria-label="Mobile navigation">
+    <ul class="mobile-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li>
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li class="current-menu-parent">
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li class="current-menu-item"><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    <div class="mobile-search">
+      <form class="search-form" role="search" aria-label="Mobile search">
+        <input id="mobile-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+      </form>
+      <div id="mobile-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- MAIN WRAPPER & WHITE CONTENT SHEET -->
+  <div class="wrapper">
+    <main id="main-content" class="content thin">
+      <article class="post">
+        <div class="post-inner">
+          <header class="post-header">
+            <h1 class="post-title">SOLARIS &mdash; Solar Sail Feasibility</h1>
+            <p class="post-subtitle">Analytical photon-momentum feasibility proposal, uncertainty budget, and four-tier flight-heritage rubric.</p>
+            <div class="post-meta-bar">
+              <span class="tag calc">Calculated</span>
+              <span><strong>Timeline:</strong> Nov 2026</span>
+              <span><strong>Focus:</strong> Photon Momentum &middot; Uncertainty Budget &middot; Mission Trade Study</span>
+            </div>
+          </header>
+
+          <div class="post-content">
+            <p><strong>Origin &amp; Scope:</strong> <em>SOLARIS</em> grew out of a Class XII physics investigation into propellantless spacecraft propulsion and matured into a structured undergraduate research proposal. Its central methodological commitment is strict separation between analytical photon-pressure calculations, proposed laboratory tests, and actual flight-proven solar sail heritage.</p>
+
+            <figure class="case-figure">
+              <img src="../assets/img/solaris-sail.jpg" alt="Illustrative optical-bench concept showing a reflective aluminized thin-film solar sail membrane tensioned on carbon-fiber booms">
+              <figcaption>Figure 1. Illustrative optical-bench concept of a tensioned aluminized thin-film sail quadrant and composite boom hub (visualizing the proposed torsion-balance &amp; membrane geometry; thrust numbers below remain analytical calculations).</figcaption>
+            </figure>
+
+            <figure class="case-figure">
+              <img src="../assets/img/fig-solaris.svg" alt="SOLARIS photon momentum vector diagram showing 145 microNewtons thrust on a 16 square meter sail at 1 AU">
+              <figcaption>Figure 2. Illustrative 1 AU analytical baseline (16 m&sup2; reflective sail, 10 kg spacecraft mass) alongside the four-tier evidence rubric.</figcaption>
+            </figure>
+
+            <h2>Baseline Analytical Calculation at 1 AU</h2>
+            <p>For an illustrative flat sail of area <code>A = 16 m&sup2;</code> integrated with a <code>m = 10 kg</code> small-spacecraft bus under normal solar incidence at <code>1 AU</code>, photon momentum transfer yields:</p>
+
+            <div class="formula-block">
+              A = 16 m&sup2;,  m = 10 kg  @  1 AU<br>
+              Net Photon Thrust:        F &approx; 145 &mu;N<br>
+              Characteristic Accel.:    a = F / m &approx; 14.5 &mu;m/s&sup2;
+            </div>
+
+            <p><strong>Explicit Epistemic Boundary:</strong> These figures are <em>calculations, not measurements</em>. To avoid treating ideal specular equations as flight performance, the proposal extends the baseline with:</p>
+            <ul>
+              <li><strong>Parameter Sweep:</strong> Sensitivity across sail area-to-mass loading, optical reflectivity degradation, and sun-incidence cone angles.</li>
+              <li><strong>Uncertainty Budget:</strong> Accounting for non-specular diffuse scatter, thermal re-emission, membrane billow/wrinkling, and attitude control torque margins.</li>
+              <li><strong>Torsion-Balance Test Concept:</strong> Ground-level experimental concept outlining vacuum, radiometric-heating, and seismic-noise constraints that dominate micro-Newton thrust characterization.</li>
+            </ul>
+
+            <h2>Four-Tier Aerospace Evidence Rubric</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Tier</th>
+                    <th>Classification &amp; Reference Scope</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Tier 1 &mdash; Flight Heritage</strong></td>
+                    <td>Demonstrated orbital/deep-space results established in literature: JAXA&rsquo;s <strong>IKAROS</strong>, The Planetary Society&rsquo;s <strong>LightSail 2</strong>, and NASA&rsquo;s <strong>ACS3</strong> composite boom demonstration.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tier 2 &mdash; Calculated</strong></td>
+                    <td>First-principles analytical estimates (such as the 145&nbsp;&mu;N / 14.5&nbsp;&mu;m/s&sup2; baseline and optical loss sweeps) stated with explicit equations and assumptions.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tier 3 &mdash; Proposed Test</strong></td>
+                    <td>Conceptual torsion-balance characterization apparatus not yet fabricated in hardware.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tier 4 &mdash; Projection</strong></td>
+                    <td>Long-duration mission delta-v extrapolations isolated clearly from verified flight data.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <nav class="post-nav" aria-label="Case study navigation">
+              <div><span>Previous Study</span><a href="./ai-domino.html">&larr; AI Domino</a></div>
+              <div style="text-align:right"><span>Next Study</span><a href="./upi-economy.html">UPI &amp; Digital Economy &rarr;</a></div>
+            </nav>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <div class="mobile-credits">
+      &copy; 2026 Rudra Joshi &middot; Bengaluru, India &middot; Evidence labels as of Dec 2026
+    </div>
+  </div>
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

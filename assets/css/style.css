@@ -1,0 +1,1286 @@
+/* ==========================================================================
+   Rudra Joshi — Academic & Engineering Portfolio
+   Template Architecture: Fukasawa Minimalist Academic Layout (Cameron Wolfe ref.)
+   Palette: #f2f2f2 canvas | #ffffff sheet & sidebar | #333333 ink | #019EBD accent
+   Typography: 'Lato', 'Helvetica Neue', Helvetica, sans-serif (18px / 1.7)
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #f2f2f2;
+  --bg-card: #ffffff;
+  --bg-subtle: #f7f7f7;
+  --bg-input: #eeeeee;
+  --bg-drawer: #2d2d2d;
+
+  --ink: #333333;
+  --ink-secondary: #555555;
+  --ink-caption: #666666;
+  --ink-muted: #767676;
+  --ink-light: #999999;
+
+  --accent: #019ebd;
+  --accent-dark: #017a92;
+  --accent-tint: #f0fafc;
+
+  --divider: #e7e7e7;
+  --border: #dddddd;
+  --border-light: #eeeeee;
+  --btn-bg: #32373c;
+
+  --font-sans: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #444444;
+  color: #ffffff;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, opacity 0.18s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Skip link for keyboard accessibility */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 1000;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 12px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   1. LEFT SIDEBAR (Fukasawa 280px persistent sidebar + fixed white backing)
+   ========================================================================== */
+
+.sidebar {
+  width: 280px;
+  padding: 50px 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+}
+
+.sidebar::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 280px;
+  background: var(--bg-card);
+  z-index: -1;
+  border-right: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Signature 3px solid #333 boxed uppercase brand title */
+.blog-title {
+  margin: 0;
+  line-height: 1;
+}
+
+.blog-title a {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--ink);
+  padding: 9px 13px;
+  border: 3px solid var(--ink);
+  text-decoration: none;
+  background: transparent;
+}
+
+.blog-title a:hover,
+.blog-title a:focus-visible {
+  background: var(--ink);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.blog-tagline {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-light);
+}
+
+/* 48px x 2px #e7e7e7 horizontal divider bars */
+.sidebar-divider {
+  width: 48px;
+  height: 2px;
+  background: var(--divider);
+  border: 0;
+  margin: 30px 0;
+}
+
+/* Persistent Hierarchical Desktop Navigation (.main-menu) */
+.main-menu,
+.main-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-menu > li {
+  margin-bottom: 14px;
+}
+
+.main-menu > li:last-child {
+  margin-bottom: 0;
+}
+
+.main-menu a {
+  display: block;
+  position: relative;
+  font-size: 12.8px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ink-light);
+  text-decoration: none;
+  padding-right: 16px;
+}
+
+.main-menu a:hover,
+.main-menu a:focus-visible {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.main-menu li.current-menu-item > a,
+.main-menu li.current-menu-parent > a {
+  color: var(--ink);
+}
+
+/* Signature #019EBD active arrow indicator */
+.main-menu li.current-menu-item > a::after {
+  content: "\203A";
+  position: absolute;
+  right: 0;
+  top: -2px;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Persistently visible indented submenu items */
+.main-menu ul.sub-menu {
+  margin-top: 10px;
+  margin-left: 18px;
+  padding-left: 10px;
+  border-left: 1px solid var(--divider);
+}
+
+.main-menu ul.sub-menu li {
+  margin-bottom: 9px;
+}
+
+.main-menu ul.sub-menu li:last-child {
+  margin-bottom: 0;
+}
+
+.main-menu ul.sub-menu a {
+  font-size: 11.8px;
+  letter-spacing: 0.7px;
+  font-weight: 700;
+}
+
+/* Sidebar Widgets */
+.widget {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.widget-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.search-form {
+  position: relative;
+}
+
+.search-field {
+  width: 100%;
+  padding: 11px 36px 11px 13px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg-input);
+  border: none;
+  border-radius: 3px;
+  outline: none;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-field::placeholder {
+  color: var(--ink-light);
+}
+
+.search-field:focus {
+  background: #e6e6e6;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.search-icon {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-light);
+  pointer-events: none;
+  font-size: 14px;
+}
+
+/* Live Search Results Dropdown inside Sidebar / Drawer */
+.search-results {
+  margin-top: 8px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  max-height: 300px;
+  overflow-y: auto;
+  display: none;
+}
+
+.search-results.active {
+  display: block;
+}
+
+.search-result-item {
+  display: block;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-light);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.search-result-item:hover,
+.search-result-item:focus-visible {
+  background: var(--accent-tint);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.search-result-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.search-result-meta {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.search-empty {
+  padding: 10px 12px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.widget-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.widget-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 13.5px;
+}
+
+.widget-list li:last-child {
+  border-bottom: none;
+}
+
+.widget-list a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+}
+
+.widget-list a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Sidebar Credits (replaces footer, matching Cameron Wolfe's CSS) */
+.credits {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink-light);
+}
+
+.credits p {
+  margin: 0 0 4px;
+}
+
+.credits a {
+  color: var(--ink-muted);
+}
+
+.credits a:hover {
+  color: var(--accent);
+}
+
+/* Mobile Toggle & #2d2d2d Mobile Navigation Drawer (hidden on desktop) */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  padding: 8px 4px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.nav-toggle:hover {
+  color: var(--ink);
+}
+
+.nav-toggle .bars {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 18px;
+}
+
+.nav-toggle .bars span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.mobile-navigation {
+  display: none;
+  background: var(--bg-drawer);
+  color: #ffffff;
+  padding: 26px 5%;
+}
+
+.mobile-navigation.open {
+  display: block;
+}
+
+.mobile-menu,
+.mobile-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-menu li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mobile-menu li:last-child {
+  border-bottom: none;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 12px 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+}
+
+.mobile-menu a:hover,
+.mobile-menu li.current-menu-item > a {
+  color: #ffffff;
+}
+
+.mobile-menu li.current-menu-item > a {
+  color: var(--accent);
+}
+
+.mobile-menu ul.sub-menu {
+  padding-left: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mobile-menu ul.sub-menu a {
+  font-size: 12px;
+  padding: 10px 0;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.mobile-search {
+  margin-top: 18px;
+}
+
+.mobile-search .search-field {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.mobile-search .search-field::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* ==========================================================================
+   2. MAIN CONTENT WRAPPER & WHITE PAGE SHEET (.content.thin + .post-inner)
+   ========================================================================== */
+
+.wrapper {
+  margin-left: 280px;
+  padding: 1px 0;
+  min-height: 100vh;
+}
+
+.content.thin {
+  width: 973px;
+  max-width: 86%;
+  margin: 50px auto;
+  background: var(--bg-card);
+  padding: 72px 0;
+}
+
+/* Narrow 620px readable editorial column inside the 973px white card */
+.post-inner {
+  width: 620px;
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+/* Wide breakout container spanning the full 973px card (like Fukasawa .alignwide) */
+.alignwide-container {
+  width: 100%;
+  padding: 0 38px;
+  margin: 36px 0;
+}
+
+/* ==========================================================================
+   3. TYPOGRAPHY & EDITORIAL ELEMENTS (.post-title, .post-content)
+   ========================================================================== */
+
+.post-header {
+  margin-bottom: 36px;
+}
+
+h1.post-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 0 0 14px;
+  letter-spacing: -0.01em;
+}
+
+.post-subtitle {
+  font-size: 15px;
+  color: var(--ink-caption);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.post-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+  font-size: 13.5px;
+  color: var(--ink-caption);
+}
+
+.post-content p {
+  margin: 0 0 1.15em;
+}
+
+.post-content h2 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 48px 0 22px;
+}
+
+.post-content h3 {
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 38px 0 16px;
+}
+
+.post-content h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 28px 0 12px;
+}
+
+.has-text-align-center {
+  text-align: center;
+}
+
+.post-content ul,
+.post-content ol {
+  margin: 0 0 1.25em;
+  padding-left: 1.35em;
+}
+
+.post-content li {
+  margin-bottom: 0.45em;
+}
+
+.post-content code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: var(--ink);
+}
+
+.post-content hr,
+.section-rule {
+  border: 0;
+  height: 1px;
+  background: var(--border-light);
+  margin: 42px 0;
+}
+
+/* ==========================================================================
+   4. EVIDENCE LABELS (Rudra's 4-tier discipline in Fukasawa aesthetic)
+   ========================================================================== */
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+  border: 1px solid currentColor;
+  vertical-align: middle;
+}
+
+.tag.built {
+  color: var(--accent-dark);
+  border-color: rgba(1, 158, 189, 0.42);
+  background: var(--accent-tint);
+}
+
+.tag.calc {
+  color: #7c5812;
+  border-color: rgba(173, 128, 31, 0.42);
+  background: #fdf9ee;
+}
+
+.tag.study {
+  color: #35546e;
+  border-color: rgba(53, 84, 110, 0.35);
+  background: #f2f6fa;
+}
+
+.tag.concept {
+  color: #5e5e5e;
+  border-color: #cccccc;
+  background: #f7f7f7;
+}
+
+/* ==========================================================================
+   5. HOMEPAGE DUAL TOP PLATES & ALTERNATING 50/50 MEDIA-TEXT SHOWCASE
+   ========================================================================== */
+
+/* Dual 50% Columns (matches Cameron Wolfe's wp-block-columns dual photo block) */
+.dual-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 26px 0 32px;
+}
+
+.visual-plate {
+  margin: 0;
+  border: 1px solid var(--border-light);
+  background: #fbfbfb;
+  overflow: hidden;
+}
+
+.visual-plate img {
+  width: 100%;
+  height: auto;
+}
+
+.visual-plate.square-photo img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* 3-Column Cropped Hardware Gallery (matches Cameron Wolfe's wp-block-gallery columns-3 is-cropped) */
+.hardware-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 26px 0 32px;
+}
+
+.hardware-gallery figure {
+  margin: 0;
+  border: 1px solid var(--border-light);
+  background: #fbfbfb;
+  display: flex;
+  flex-direction: column;
+}
+
+.hardware-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.hardware-gallery figcaption {
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink-caption);
+  background: #ffffff;
+  border-top: 1px solid var(--border-light);
+  flex: 1;
+}
+
+@media (max-width: 680px) {
+  .hardware-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+.visual-plate figcaption {
+  padding: 9px 12px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-caption);
+  border-top: 1px solid var(--border-light);
+  background: #ffffff;
+}
+
+/* Showcase Section Header, Legend & Category Filter Chips */
+.showcase-header {
+  text-align: center;
+  margin: 12px auto 26px;
+  max-width: 620px;
+  padding: 0 20px;
+}
+
+.showcase-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.evidence-legend {
+  font-size: 13.5px;
+  color: var(--ink-caption);
+  margin: 0 0 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.filter-chip {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: #ffffff;
+  color: var(--ink-caption);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.filter-chip.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+/* Signature Fukasawa / Gutenberg 50/50 Alternating Split Rows */
+.showcase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.media-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.media-text:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.media-text.hide {
+  display: none;
+}
+
+.media-text.has-media-on-the-right .media-text__media {
+  order: 2;
+}
+
+.media-text.has-media-on-the-right .media-text__content {
+  order: 1;
+}
+
+.media-text__media {
+  border: 1px solid var(--border-light);
+  background: #fafafa;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.media-text__media a {
+  display: block;
+}
+
+.media-text__media:hover {
+  border-color: var(--accent);
+}
+
+.media-text__content {
+  padding: 4px 6px;
+}
+
+.media-text__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.media-text__title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.32;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.media-text__title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.media-text__title a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.media-text__summary {
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+  margin: 0 0 12px;
+}
+
+.stack-inline {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.stack-inline li {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 2px 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: 2px;
+  color: var(--ink-caption);
+  margin: 0;
+}
+
+.media-text__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.media-text__links a {
+  color: var(--accent);
+}
+
+.media-text__links a:hover {
+  color: var(--accent-dark);
+}
+
+/* ==========================================================================
+   6. SUBPAGE COMPONENTS (Figures, Report Viewer Boxes, Tables, Buttons)
+   ========================================================================== */
+
+.case-figure {
+  margin: 28px 0 32px;
+  border: 1px solid var(--border-light);
+  background: #fbfbfb;
+}
+
+.case-figure figcaption {
+  padding: 11px 16px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-caption);
+  background: #ffffff;
+  border-top: 1px solid var(--border-light);
+}
+
+/* Fukasawa / Embed-Any-Document Inspired Technical Dossier / Report Card */
+.report-box {
+  margin: 32px 0;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.report-box__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: #efefef;
+  border-bottom: 1px solid var(--border);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.report-box__body {
+  padding: 18px 20px;
+  background: #ffffff;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.report-box__body p:last-child,
+.report-box__body ul:last-child {
+  margin-bottom: 0;
+}
+
+/* Clean Technical Data Tables */
+.data-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0 30px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 11px 13px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.data-table th {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--ink);
+  background: var(--bg-subtle);
+  border-top: 1px solid var(--border);
+}
+
+/* Equation / Formula Block */
+.formula-block {
+  margin: 22px 0;
+  padding: 16px 20px;
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-mono);
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink);
+  overflow-x: auto;
+}
+
+/* Index List (for /projects.html and /research.html) */
+.index-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 34px;
+}
+
+.index-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.index-item:first-child {
+  border-top: 1px solid var(--border-light);
+}
+
+.index-item__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.index-item__title {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.index-item__title a {
+  color: var(--ink);
+}
+
+.index-item__title a:hover {
+  color: var(--accent);
+}
+
+.index-item__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.index-item p {
+  margin: 6px 0 0;
+  font-size: 15.5px;
+  color: var(--ink-secondary);
+}
+
+/* Block Buttons (exact Fukasawa .wp-block-button__link metrics) */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.btn-block {
+  display: inline-block;
+  background: var(--btn-bg);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  padding: 0.78em 1.35em;
+  border-radius: 4px;
+  border: 1px solid var(--btn-bg);
+  text-decoration: none;
+}
+
+.btn-block:hover,
+.btn-block:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn-block.outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.btn-block.outline:hover,
+.btn-block.outline:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+
+/* Prev / Next Case Study Pagination at bottom of subpages */
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+  font-size: 14.5px;
+}
+
+.post-nav a {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.post-nav span {
+  display: block;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--ink-light);
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE BREAKPOINTS (Exact Fukasawa 1000px / 780px / 600px)
+   ========================================================================== */
+
+@media (max-width: 1000px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    padding: 24px 5%;
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sidebar::before,
+  .sidebar-desktop-only {
+    display: none;
+  }
+
+  .blog-tagline {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .wrapper {
+    margin-left: 0;
+    min-height: auto;
+  }
+
+  .content.thin {
+    margin: 36px auto;
+    padding: 54px 0;
+  }
+}
+
+@media (max-width: 781px) {
+  .dual-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .alignwide-container {
+    padding: 0 7.5%;
+  }
+
+  .media-text {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .media-text.has-media-on-the-right .media-text__media {
+    order: 1;
+  }
+
+  .media-text.has-media-on-the-right .media-text__content {
+    order: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16.5px;
+  }
+
+  .content.thin {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 40px 0 52px;
+  }
+
+  .post-inner {
+    width: 88%;
+    max-width: 88%;
+  }
+
+  .alignwide-container {
+    padding: 0 6%;
+  }
+
+  h1.post-title {
+    font-size: 30px;
+  }
+
+  .post-content h2,
+  .showcase-header h2 {
+    font-size: 25px;
+  }
+}
+
+/* Mobile footer fallback when sidebar credits are hidden <= 1000px */
+.mobile-credits {
+  display: none;
+  text-align: center;
+  padding: 24px 5% 36px;
+  font-size: 13px;
+  color: var(--ink-light);
+}
+
+@media (max-width: 1000px) {
+  .mobile-credits {
+    display: block;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 12pt;
+  }
+  .sidebar,
+  .mobile-navigation,
+  .filter-bar,
+  .post-nav,
+  .mobile-credits {
+    display: none !important;
+  }
+  .wrapper {
+    margin-left: 0;
+  }
+  .content.thin,
+  .post-inner {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}

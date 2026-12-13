@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="ClinScribe Consent and Privilege Isolation Architecture">
+  <rect width="600" height="420" fill="#fafbfc"/>
+  <rect x="16" y="16" width="568" height="388" fill="#ffffff" stroke="#e5e8ec" stroke-width="1.5"/>
+  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" fill="#019ebd" letter-spacing="1.2">CLINSCRIBE // CONSENT-GATED CLINICAL NOTE ARCHITECTURE</text>
+  <line x1="36" y1="62" x2="564" y2="62" stroke="#eeeeee" stroke-width="1.5"/>
+
+  <!-- Step 1 Consent Gate -->
+  <rect x="36" y="92" width="144" height="86" rx="4" fill="#333333"/>
+  <text x="108" y="122" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="700" fill="#9bdce9">GATE 01</text>
+  <text x="108" y="143" text-anchor="middle" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Patient Consent</text>
+  <text x="108" y="162" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#cccccc">Blocks mic until active</text>
+
+  <line x1="180" y1="135" x2="218" y2="135" stroke="#019ebd" stroke-width="2.2"/>
+  <polygon points="218,130 228,135 218,140" fill="#019ebd"/>
+
+  <!-- Step 2 ASR + Structuring -->
+  <rect x="228" y="92" width="152" height="86" rx="4" fill="#f0fafc" stroke="#019ebd" stroke-width="1.5"/>
+  <text x="304" y="118" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Bilingual ASR &amp; Draft</text>
+  <text x="304" y="138" text-anchor="middle" font-family="Lato, sans-serif" font-size="12" fill="#555555">Hindi–English Switching</text>
+  <text x="304" y="158" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#017a92">Uncertainty Flagged</text>
+
+  <line x1="380" y1="135" x2="416" y2="135" stroke="#019ebd" stroke-width="2.2"/>
+  <polygon points="416,130 426,135 416,140" fill="#019ebd"/>
+
+  <!-- Step 3 Clinician Signoff -->
+  <rect x="426" y="92" width="138" height="86" rx="4" fill="#fafafa" stroke="#333333" stroke-width="1.5"/>
+  <text x="495" y="122" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Clinician Review</text>
+  <text x="495" y="142" text-anchor="middle" font-family="Lato, sans-serif" font-size="12" fill="#555555">Zod Schema Validation</text>
+  <text x="495" y="160" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" fill="#666666">Draft ≠ Final Record</text>
+
+  <!-- API Isolation Boundary -->
+  <line x1="36" y1="212" x2="564" y2="212" stroke="#019ebd" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="200" y="201" width="200" height="22" fill="#ffffff"/>
+  <text x="300" y="216" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="700" fill="#017a92">PRIVILEGE ISOLATION BOUNDARY</text>
+
+  <!-- Bottom 2 isolated scopes -->
+  <rect x="36" y="242" width="246" height="84" rx="4" fill="#fafafa" stroke="#cccccc"/>
+  <text x="54" y="268" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#333333">Doctor API Scope</text>
+  <text x="54" y="289" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">Edit drafts · Resolve uncertainty flags</text>
+  <text x="54" y="308" font-family="Menlo, monospace" font-size="11" fill="#017a92">Reopen → auto-revokes patient token</text>
+
+  <rect x="318" y="242" width="246" height="84" rx="4" fill="#fafafa" stroke="#cccccc"/>
+  <text x="336" y="268" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#333333">Patient API Scope</text>
+  <text x="336" y="289" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">Read-only approved summary only</text>
+  <text x="336" y="308" font-family="Menlo, monospace" font-size="11" fill="#333333">13-step runbook · HTTP 401 checks</text>
+
+  <text x="300" y="366" text-anchor="middle" font-family="Menlo, monospace" font-size="11.5" fill="#666666">TypeScript · React · Zod · Vitest · Appwrite · Deepgram · Sarvam</text>
+</svg>

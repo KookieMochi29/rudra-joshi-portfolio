@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="DNA Molecular Data Storage Encoding and Sequencing Pipeline">
+  <rect width="600" height="420" fill="#fafbfc"/>
+  <rect x="16" y="16" width="568" height="388" fill="#ffffff" stroke="#e5e8ec" stroke-width="1.5"/>
+  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" fill="#019ebd" letter-spacing="1.2">DNA ARCHIVAL STORAGE // ENCODING &amp; ERROR-CORRECTION PIPELINE</text>
+  <line x1="36" y1="62" x2="564" y2="62" stroke="#eeeeee" stroke-width="1.5"/>
+
+  <!-- 4 Pipeline Stages -->
+  <g transform="translate(36, 98)">
+    <rect width="116" height="106" rx="4" fill="#333333"/>
+    <text x="58" y="30" text-anchor="middle" font-family="Menlo, monospace" font-size="10" fill="#9bdce9">STAGE 01</text>
+    <text x="58" y="54" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Bitstream &amp;</text>
+    <text x="58" y="72" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Indexing</text>
+    <text x="58" y="93" text-anchor="middle" font-family="Menlo, monospace" font-size="10" fill="#cccccc">0110 1001...</text>
+  </g>
+
+  <line x1="152" y1="151" x2="172" y2="151" stroke="#019ebd" stroke-width="2"/>
+
+  <g transform="translate(172, 98)">
+    <rect width="120" height="106" rx="4" fill="#f0fafc" stroke="#019ebd" stroke-width="1.5"/>
+    <text x="60" y="30" text-anchor="middle" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#017a92">STAGE 02</text>
+    <text x="60" y="54" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Outer / Inner</text>
+    <text x="60" y="72" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">ECC Coding</text>
+    <text x="60" y="93" text-anchor="middle" font-family="Menlo, monospace" font-size="10" fill="#555555">Indel / Sub guard</text>
+  </g>
+
+  <line x1="292" y1="151" x2="312" y2="151" stroke="#019ebd" stroke-width="2"/>
+
+  <g transform="translate(312, 98)">
+    <rect width="120" height="106" rx="4" fill="#f0fafc" stroke="#019ebd" stroke-width="1.5"/>
+    <text x="60" y="30" text-anchor="middle" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#017a92">STAGE 03</text>
+    <text x="60" y="54" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Constrained</text>
+    <text x="60" y="72" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Base Mapping</text>
+    <text x="60" y="93" text-anchor="middle" font-family="Menlo, monospace" font-size="10" fill="#555555">A · C · G · T</text>
+  </g>
+
+  <line x1="432" y1="151" x2="452" y2="151" stroke="#019ebd" stroke-width="2"/>
+
+  <g transform="translate(452, 98)">
+    <rect width="112" height="106" rx="4" fill="#fafafa" stroke="#333333" stroke-width="1.5"/>
+    <text x="56" y="30" text-anchor="middle" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#666666">STAGE 04</text>
+    <text x="56" y="54" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Synthesis &amp;</text>
+    <text x="56" y="72" text-anchor="middle" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Sequencing</text>
+    <text x="56" y="93" text-anchor="middle" font-family="Menlo, monospace" font-size="10" fill="#666666">Oligo Pool</text>
+  </g>
+
+  <!-- Biochemical & Systems Constraints -->
+  <rect x="36" y="234" width="254" height="132" rx="4" fill="#fafafa" stroke="#dddddd"/>
+  <text x="54" y="260" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Biochemical Channel Rules</text>
+  <text x="54" y="284" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">• Balanced GC content (~40–60%)</text>
+  <text x="54" y="306" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">• Homopolymer run-length limit</text>
+  <text x="54" y="328" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">• Oligo fragment address headers</text>
+
+  <rect x="310" y="234" width="254" height="132" rx="4" fill="#fafafa" stroke="#dddddd"/>
+  <text x="328" y="260" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Practical Bottlenecks Identified</text>
+  <text x="328" y="284" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">• Synthesis cost per megabyte</text>
+  <text x="328" y="306" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">• Hours-scale read/write latency</text>
+  <text x="328" y="328" font-family="Lato, sans-serif" font-size="12.5" fill="#017a92">→ Cold archival tier, not RAM/SSD</text>
+</svg>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CanSat 2027 — Team Singularity — Rudra Joshi</title>
+  <meta name="description" content="Systems lead engineering brief for CanSat 2027 Team Singularity PocketQube avionics and CAD by Rudra Joshi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- LEFT SIDEBAR (Fukasawa 280px persistent navigation & widgets) -->
+  <aside class="sidebar" aria-label="Site navigation and profile">
+    <div class="sidebar-header">
+      <div class="blog-title">
+        <a href="../index.html">Rudra Joshi</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation">
+        <span>Menu</span>
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <p class="blog-tagline">B.Tech CS &amp; AI &middot; Tensor School of CS &amp; AI (S-VYASA), Bengaluru</p>
+
+    <div class="sidebar-desktop-only">
+      <hr class="sidebar-divider">
+
+      <nav aria-label="Primary">
+        <ul class="main-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li class="current-menu-parent">
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li class="current-menu-item"><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      </nav>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget widget_search">
+        <form class="search-form" role="search" aria-label="Search portfolio">
+          <input id="sidebar-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+        </form>
+        <div id="sidebar-search-results" class="search-results" role="region" aria-label="Search results"></div>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="widget">
+        <h2 class="widget-title">Direct Links</h2>
+        <ul class="widget-list">
+          <li><a href="mailto:rudrajoshi1802@gmail.com">rudrajoshi1802@gmail.com</a></li>
+          <li><a href="https://github.com/KookieMochi29" target="_blank" rel="noopener noreferrer">GitHub (@KookieMochi29) &nearr;</a></li>
+          <li><a href="https://www.linkedin.com/in/rudra-joshi-235196365" target="_blank" rel="noopener noreferrer">LinkedIn Profile &nearr;</a></li>
+          <li><a href="../academic-record.html">ICPC Regionalist &rsquo;26</a></li>
+        </ul>
+      </div>
+
+      <hr class="sidebar-divider">
+
+      <div class="credits">
+        <p>&copy; 2026 Rudra Joshi.</p>
+        <p>Bengaluru, India.</p>
+        <p>Evidence labels current as of Dec 2026.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE SLIDE-DOWN DRAWER (<= 1000px, Fukasawa #2d2d2d drawer) -->
+  <div id="mobile-navigation" class="mobile-navigation" aria-label="Mobile navigation">
+    <ul class="mobile-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li class="current-menu-parent">
+          <a href="../projects.html">Projects</a>
+          <ul class="sub-menu">
+            <li><a href="../projects/clinscribe.html">ClinScribe: Clinical Voice AI</a></li>
+            <li class="current-menu-item"><a href="../projects/cansat.html">CanSat 2027: Team Singularity</a></li>
+            <li><a href="../projects/fluentify.html">Fluentify AI & Prototypes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="../research.html">Research</a>
+          <ul class="sub-menu">
+            <li><a href="../research/ai-domino.html">AI Domino: Systemic Risk</a></li>
+            <li><a href="../research/solaris.html">SOLARIS: Solar Sail Feasibility</a></li>
+            <li><a href="../research/upi-economy.html">UPI & the Digital Economy</a></li>
+            <li><a href="../research/dna-storage.html">DNA as a Data Medium</a></li>
+          </ul>
+        </li>
+        <li><a href="../academic-record.html">Academic Record</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    <div class="mobile-search">
+      <form class="search-form" role="search" aria-label="Mobile search">
+        <input id="mobile-search-input" class="search-field" type="search" placeholder="Search portfolio..." autocomplete="off">
+      </form>
+      <div id="mobile-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- MAIN WRAPPER & WHITE CONTENT SHEET -->
+  <div class="wrapper">
+    <main id="main-content" class="content thin">
+      <article class="post">
+        <div class="post-inner">
+          <header class="post-header">
+            <h1 class="post-title">CanSat 2027 &mdash; Team Singularity</h1>
+            <p class="post-subtitle">Systems engineering lead across mechanical CAD, avionics, telemetry, and flight software.</p>
+            <div class="post-meta-bar">
+              <span class="tag built">In Progress</span>
+              <span><strong>Timeline:</strong> 2026&ndash;27</span>
+              <span><strong>Stack:</strong> CAD &middot; 3D Printing &middot; ESP32 &middot; Bosch BMP &middot; XBee</span>
+            </div>
+          </header>
+
+          <div class="post-content">
+            <p><strong>Role &amp; Architecture:</strong> As team lead for <em>Team Singularity</em>, I coordinate a four-subsystem undergraduate aerospace build spanning mechanical structure, embedded electronics, RF telemetry, and flight software under a strict <strong>US$1,000</strong> bill-of-materials cost cap.</p>
+
+            <figure class="case-figure">
+              <img src="../assets/img/cansat-bench.jpg" alt="3D-printed CanSat cylindrical deployment container alongside PocketQube frame, ESP32, Bosch BMP pressure sensor, and XBee radio module on workbench">
+              <figcaption>Figure 1. Workbench integration overview: 3D-printed container shell, PocketQube structural frame, ESP32 flight MCU, Bosch BMP pressure sensor, and XBee RF module.</figcaption>
+            </figure>
+
+            <h2>Hardware Prototyping Progression</h2>
+            <div class="hardware-gallery">
+              <figure>
+                <img src="../assets/img/cansat-cad-fit.jpg" alt="3D-printed PocketQube inner frame sliding into cylindrical CanSat deployment container in front of CAD assembly model">
+                <figcaption><strong>1. CAD &amp; Fit Check:</strong> Verifying 3D-printed PocketQube and container clearances against the CAD model.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/cansat-bench.jpg" alt="Mechanical structure and avionics components laid out with digital calipers">
+                <figcaption><strong>2. Structural Assembly:</strong> Mechanical envelope and fasteners kept within the US$1,000 BOM cap.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/cansat-avionics.jpg" alt="Breadboard bench test wiring ESP32 microcontroller to Bosch BMP sensor and XBee RF module">
+                <figcaption><strong>3. Avionics Bench Test:</strong> Breadboard validation of ESP32, Bosch BMP altimetry, and XBee packet framing.</figcaption>
+              </figure>
+            </div>
+
+            <figure class="case-figure">
+              <img src="../assets/img/fig-cansat.svg" alt="CanSat 2027 Team Singularity container and PocketQube CAD envelope with ESP32, Bosch BMP, and XBee telemetry">
+              <figcaption>Figure 2. Subsystem avionics and telemetry architecture across the four coordinated engineering tracks.</figcaption>
+            </figure>
+
+            <h2>Subsystem Integration</h2>
+            <ul>
+              <li><strong>Mechanical CAD &amp; Fit Prototyping:</strong> Both the outer deployment container and inner PocketQube payload structure are modeled in CAD and 3D-printed to verify physical tolerances, board clearances, and deployment geometry early.</li>
+              <li><strong>Embedded Avionics:</strong> Built around an <code>ESP32</code> microcontroller interfaced with a <code>Bosch BMP</code> barometric pressure sensor for descent-rate and altitude estimation.</li>
+              <li><strong>RF Telemetry &amp; Flight Software:</strong> <code>XBee</code> radio downlink handling framed telemetry packets, flight-state transitions, and fault-tolerant sensor polling.</li>
+              <li><strong>Cost Discipline:</strong> Component selection, test prints, and spares tracked within the competition&rsquo;s US$1,000 ceiling.</li>
+            </ul>
+
+            <div class="report-box">
+              <div class="report-box__header">
+                <span>Transparent Competition Status</span>
+                <span>Status: In Progress (2026&ndash;27)</span>
+              </div>
+              <div class="report-box__body">
+                <p>India&rsquo;s team slots for the cycle were allocated by random draw and Team Singularity was not drawn in the initial lottery. Rather than shelving the hardware, we kept building and integrating subsystems toward full <strong>Preliminary Design Review (PDR)</strong> readiness in case a waitlist slot opens and to complete end-to-end bench validation.</p>
+              </div>
+            </div>
+
+            <nav class="post-nav" aria-label="Case study navigation">
+              <div><span>Previous Project</span><a href="./clinscribe.html">&larr; ClinScribe</a></div>
+              <div style="text-align:right"><span>Next Project</span><a href="./fluentify.html">Fluentify AI &amp; Prototypes &rarr;</a></div>
+            </nav>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <div class="mobile-credits">
+      &copy; 2026 Rudra Joshi &middot; Bengaluru, India &middot; Evidence labels as of Dec 2026
+    </div>
+  </div>
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

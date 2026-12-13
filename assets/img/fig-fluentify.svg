@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Fluentify AI Voice Coaching and Early Prototypes">
+  <rect width="600" height="420" fill="#fafbfc"/>
+  <rect x="16" y="16" width="568" height="388" fill="#ffffff" stroke="#e5e8ec" stroke-width="1.5"/>
+  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" fill="#019ebd" letter-spacing="1.2">FLUENTIFY AI (VOCA) &amp; EARLY-STAGE CONCEPT PROTOTYPES</text>
+  <line x1="36" y1="62" x2="564" y2="62" stroke="#eeeeee" stroke-width="1.5"/>
+
+  <!-- Fluentify Built Loop -->
+  <rect x="36" y="86" width="528" height="142" rx="4" fill="#f0fafc" stroke="#019ebd" stroke-width="1.4"/>
+  <text x="56" y="112" font-family="Menlo, monospace" font-size="10.5" font-weight="700" fill="#017a92">BUILT &amp; DEPLOYED // FLUENTIFY AI (VOCA)</text>
+
+  <rect x="56" y="128" width="144" height="76" rx="3" fill="#ffffff" stroke="#cdeaf0"/>
+  <text x="128" y="158" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#333333">Voice &amp; Text Input</text>
+  <text x="128" y="178" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#666666">Noise &amp; accent tolerant</text>
+
+  <line x1="200" y1="166" x2="228" y2="166" stroke="#019ebd" stroke-width="2"/>
+
+  <rect x="228" y="128" width="144" height="76" rx="3" fill="#ffffff" stroke="#cdeaf0"/>
+  <text x="300" y="158" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#333333">AI Speech Coach</text>
+  <text x="300" y="178" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#666666">Speaking &amp; writing drills</text>
+
+  <line x1="372" y1="166" x2="400" y2="166" stroke="#019ebd" stroke-width="2"/>
+
+  <rect x="400" y="128" width="144" height="76" rx="3" fill="#333333"/>
+  <text x="472" y="158" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Interview Readiness</text>
+  <text x="472" y="178" text-anchor="middle" font-family="Lato, sans-serif" font-size="11.5" fill="#9bdce9">Underserved learners</text>
+
+  <!-- Early concepts clearly separated -->
+  <rect x="36" y="250" width="254" height="122" rx="4" fill="#f7f7f7" stroke="#cccccc"/>
+  <text x="54" y="276" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#666666">CONCEPT // SEE ME</text>
+  <text x="54" y="300" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Reflective Companion</text>
+  <text x="54" y="322" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">Socratic questioning with explicit</text>
+  <text x="54" y="340" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">ethical guardrails (early-stage).</text>
+
+  <rect x="310" y="250" width="254" height="122" rx="4" fill="#f7f7f7" stroke="#cccccc"/>
+  <text x="328" y="276" font-family="Menlo, monospace" font-size="10" font-weight="700" fill="#666666">CONCEPT // INTROKIT</text>
+  <text x="328" y="300" font-family="Lato, sans-serif" font-size="13.5" font-weight="700" fill="#333333">Candidate Screening Prototype</text>
+  <text x="328" y="322" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">Summer AI camp prototype; no</text>
+  <text x="328" y="340" font-family="Lato, sans-serif" font-size="12.5" fill="#555555">production deployment claimed.</text>
+</svg>
