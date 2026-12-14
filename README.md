@@ -1,7 +1,6 @@
 # Rudra Joshi — Academic & Engineering Portfolio
 
-A static, zero-dependency multi-page portfolio modeled directly on the **Fukasawa** academic template (as used on [Cameron Wolfe's Dartmouth portfolio](https://journeys.dartmouth.edu/cameronjwolfe23/)).
-
+A static, zero-dependency multi-page portfolio modeled directly on the **Fukasawa** academic template.
 ## Design & Structure
 
 - **Template Layout:** Persistent `280px` white left sidebar (with boxed `3px solid #333` uppercase header, hierarchical visible submenu tree, live search widget, direct links, and sidebar credits) paired with a centered `973px` white sheet (`620px` prose column + `973px` full-card alternating 50/50 media-text showcase rows) over a `#f2f2f2` canvas.
