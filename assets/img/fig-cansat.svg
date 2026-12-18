@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="CanSat 2027 Team Singularity PocketQube Avionics Block Diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="World CanSat Contest 2027 Team Singularity PocketQube Avionics Block Diagram">
   <rect width="600" height="420" fill="#fafbfc"/>
   <rect x="16" y="16" width="568" height="388" fill="#ffffff" stroke="#e5e8ec" stroke-width="1.5"/>
-  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="11" font-weight="700" fill="#019ebd" letter-spacing="1.2">CANSAT 2027 // TEAM SINGULARITY AVIONICS &amp; MECHANICAL FIT</text>
+  <text x="36" y="48" font-family="Menlo, Monaco, monospace" font-size="10.5" font-weight="700" fill="#019ebd" letter-spacing="0.9">WORLD CANSAT CONTEST 2027 // TEAM SINGULARITY AVIONICS</text>
   <line x1="36" y1="62" x2="564" y2="62" stroke="#eeeeee" stroke-width="1.5"/>
 
   <!-- Outer Container CAD Envelope -->

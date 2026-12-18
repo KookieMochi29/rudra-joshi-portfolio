@@ -12,7 +12,7 @@ A static, zero-dependency multi-page portfolio modeled directly on the **Fukasaw
 - `index.html` — Overview, dual portrait/workbench header, research bio, and 7 alternating 50/50 wide showcase rows with live domain filtering
 - `projects.html` — Categorized index of systems, applied AI, hardware, and early concept prototypes
   - `projects/clinscribe.html` — *ClinScribe: Voice-First Clinical Notes*
-  - `projects/cansat.html` — *CanSat 2027: Team Singularity*
+  - `projects/cansat.html` — *World CanSat Contest 2027: Team Singularity*
   - `projects/fluentify.html` — *Fluentify AI / Voca & Early Prototypes*
 - `research.html` — Research statement, four-pillar methodology, and research studies index
   - `research/ai-domino.html` — *AI Domino: Institutional Risk Terminal*

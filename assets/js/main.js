@@ -77,10 +77,10 @@
       keywords: 'solaris solar sail feasibility photon momentum 145 un 16 m2 10 kg 1 au ikaros lightsail acs3 torsion balance uncertainty aerospace propulsion'
     },
     {
-      title: 'CanSat 2027 — Team Singularity',
+      title: 'World CanSat Contest 2027 — Team Singularity',
       path: 'projects/cansat.html',
       meta: 'Projects · In Progress · 2026–27',
-      keywords: 'cansat 2027 team singularity pocketqube cad 3d printed esp32 bosch bmp xbee telemetry flight software pdr hardware'
+      keywords: 'world cansat contest 2027 team singularity pocketqube cad 3d printed esp32 bosch bmp xbee telemetry flight software pdr hardware'
     },
     {
       title: 'UPI and the Digital Economy',
