@@ -56,7 +56,7 @@
       title: 'Rudra Joshi — Home & Overview',
       path: 'index.html',
       meta: 'Overview · B.Tech CS & AI · S-VYASA Bengaluru',
-      keywords: 'rudra joshi portfolio home overview statement icpc bengaluru tensor svyasa summer 2027'
+      keywords: 'rudra joshi portfolio home overview statement icpc jee main 99.09 sat 1500 bengaluru tensor svyasa summer 2027'
     },
     {
       title: 'AI Domino — Institutional Risk Terminal',
@@ -103,8 +103,8 @@
     {
       title: 'Research Index & Methodology',
       path: 'research.html',
-      meta: 'Research · Statement & 4-Tier Evidence Rubric',
-      keywords: 'research statement methodology evidence assumption lineage failure mode reproducible'
+      meta: 'Research · Statement & 5-Label Evidence Rubric',
+      keywords: 'research statement methodology evidence assumption lineage failure mode reproducible mathematical modelling'
     },
     {
       title: 'Projects Index',
@@ -115,8 +115,8 @@
     {
       title: 'Academic Record & Honours',
       path: 'academic-record.html',
-      meta: 'Education · ICPC Amritapuri Regional · Olympiads',
-      keywords: 'academic record education btech tensor svyasa indirapuram deloitte internship acm icpc amritapuri regional vidyarthi vigyan manthan sof nso imo mathletics c++ sql linux'
+      meta: 'JEE 99.09%ile · SAT 1500 · ICPC Regionalist · Olympiads',
+      keywords: 'academic record education btech tensor svyasa indirapuram deloitte jee main 99.09 percentile sat 1500 college board acm icpc amritapuri regional vidyarthi vigyan manthan vvm sof nso imo gold medal csi verve relay rush mathletics silico battles goethe zertifikat german hindi english c++ sql linux tableau'
     },
     {
       title: 'Contact & Summer 2027 Placement',

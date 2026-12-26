@@ -19,7 +19,7 @@ A static, zero-dependency multi-page portfolio modeled directly on the **Fukasaw
   - `research/solaris.html` — *SOLARIS: Solar Sail Feasibility*
   - `research/upi-economy.html` — *UPI and the Digital Economy*
   - `research/dna-storage.html` — *DNA as a Long-Term Data Medium*
-- `academic-record.html` — Education, ACM ICPC Asia West Amritapuri Regional 2026 & olympiad honours, internships, and technical stack
+- `academic-record.html` — Education, standardized examinations (JEE Main 99.09 percentile, SAT 1500/1600), ACM ICPC Asia West Amritapuri Regional 2026 & olympiad honours, Goethe-Zertifikat A1, Deloitte simulations, and 7-domain technical skills matrix
 - `contact.html` — Summer 2027 research placement contact directory
 
 ## Local Preview
