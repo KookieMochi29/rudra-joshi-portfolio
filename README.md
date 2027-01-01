@@ -9,17 +9,16 @@ A static, zero-dependency multi-page portfolio modeled directly on the **Fukasaw
 
 ## Pages
 
-- `index.html` — Overview, dual portrait/workbench header, research bio, and 7 alternating 50/50 wide showcase rows with live domain filtering
-- `projects.html` — Categorized index of systems, applied AI, hardware, and early concept prototypes
+- `index.html` — Overview, dual portrait/workbench header, research bio, and 6 alternating 50/50 wide showcase rows with live domain filtering
+- `projects.html` — Categorized index of systems, applied AI, and early concept prototypes
   - `projects/clinscribe.html` — *ClinScribe: Voice-First Clinical Notes*
-  - `projects/cansat.html` — *World CanSat Contest 2027: Team Singularity*
   - `projects/fluentify.html` — *Fluentify AI / Voca & Early Prototypes*
 - `research.html` — Research statement, four-pillar methodology, and research studies index
   - `research/ai-domino.html` — *AI Domino: Institutional Risk Terminal*
   - `research/solaris.html` — *SOLARIS: Solar Sail Feasibility*
   - `research/upi-economy.html` — *UPI and the Digital Economy*
   - `research/dna-storage.html` — *DNA as a Long-Term Data Medium*
-- `academic-record.html` — Education, standardized examinations (JEE Main 99.09 percentile, SAT 1500/1600), ACM ICPC Asia West Amritapuri Regional 2026 & olympiad honours, Goethe-Zertifikat A1, Deloitte simulations, and 7-domain technical skills matrix
+- `academic-record.html` — Education, standardized examinations (JEE Main 99.09 percentile, SAT 1500/1600), ACM ICPC Asia West Amritapuri Regional 2026 & olympiad honours, Goethe-Zertifikat A1, Deloitte simulations, and 6-domain technical skills matrix
 - `contact.html` — Summer 2027 research placement contact directory
 
 ## Local Preview

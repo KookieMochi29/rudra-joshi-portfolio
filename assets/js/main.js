@@ -77,12 +77,6 @@
       keywords: 'solaris solar sail feasibility photon momentum 145 un 16 m2 10 kg 1 au ikaros lightsail acs3 torsion balance uncertainty aerospace propulsion'
     },
     {
-      title: 'World CanSat Contest 2027 — Team Singularity',
-      path: 'projects/cansat.html',
-      meta: 'Projects · In Progress · 2026–27',
-      keywords: 'world cansat contest 2027 team singularity pocketqube cad 3d printed esp32 bosch bmp xbee telemetry flight software pdr hardware'
-    },
-    {
       title: 'UPI and the Digital Economy',
       path: 'research/upi-economy.html',
       meta: 'Research · Study · Oct 2026',
@@ -103,14 +97,14 @@
     {
       title: 'Research Index & Methodology',
       path: 'research.html',
-      meta: 'Research · Statement & 5-Label Evidence Rubric',
+      meta: 'Research · Statement & 4-Tier Evidence Rubric',
       keywords: 'research statement methodology evidence assumption lineage failure mode reproducible mathematical modelling'
     },
     {
       title: 'Projects Index',
       path: 'projects.html',
-      meta: 'Projects · Systems, Applied AI & Hardware',
-      keywords: 'all projects systems applied ai hardware prototypes'
+      meta: 'Projects · Systems & Applied AI',
+      keywords: 'all projects systems applied ai prototypes'
     },
     {
       title: 'Academic Record & Honours',
